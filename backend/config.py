@@ -9,7 +9,12 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 
 class Settings(BaseSettings):
-    model_config = SettingsConfigDict(env_file=".env", extra="ignore")
+    # ``model_path`` collides with pydantic v2's default ``model_*`` protected
+    # namespace and raises a startup warning. We genuinely want the name, so
+    # opt out of the namespace check.
+    model_config = SettingsConfigDict(
+        env_file=".env", extra="ignore", protected_namespaces=("settings_",)
+    )
 
     app_name: str = "LeakWatch API"
     environment: str = "dev"

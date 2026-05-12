@@ -58,9 +58,9 @@ pip install -r requirements-dev.txt
 # 3. Environment
 cp .env.example .env
 
-# 4. Hydrate gitignored data files from the csv-reference snapshot
-#    (creates data/raw/mgnrega.csv etc. so the ML pipeline can run)
-python -m tools.hydrate_data
+# 4. One-shot bootstrap: hydrate CSVs, train, score, seed the backend DB.
+#    Idempotent. Use `--skip-train` to reuse the existing model artifact.
+tools/bootstrap.sh
 
 # 5. Local infra (Postgres + Redis)
 docker compose -f infra/docker-compose.yml up -d

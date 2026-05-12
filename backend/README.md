@@ -6,9 +6,15 @@ FastAPI service that serves precomputed scores to the frontend and runs live CSV
 
 ```bash
 pip install -r requirements.txt
-python -m ml.train --scheme MGNREGA   # Phase 1 — produces model artifact
-python -m ml.score --scheme MGNREGA   # Phase 1 — writes data/processed/scores-*.csv
-python -m backend.seed                # Loads scheme/districts/yearly/scores into SQLite
+
+# Shortcut: hydrate CSVs + train + score + seed in one go. Idempotent.
+tools/bootstrap.sh
+# Or run the steps individually:
+#   python -m tools.hydrate_data        # restore gitignored CSVs from csv-reference/
+#   python -m ml.train --scheme MGNREGA # Phase 1 — produces model artifact
+#   python -m ml.score --scheme MGNREGA # Phase 1 — writes data/processed/scores-*.csv
+#   python -m backend.seed              # Loads scheme/districts/yearly/scores into SQLite
+
 uvicorn backend.main:app --reload     # Serve at http://localhost:8000
 ```
 
