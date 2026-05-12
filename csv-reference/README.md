@@ -6,6 +6,10 @@ Duplicates of every CSV used in the project, copied here for easy reference.
 Filenames are flattened from the original paths (`/` → `_`) so the source is
 always recoverable from the filename.
 
+On a fresh clone, gitignored paths like `data/raw/` are empty. Run
+`python -m tools.hydrate_data` to copy every snapshot below back to its
+canonical path so the ML pipeline can run.
+
 ## Sources
 
 | File | Source path | Role |

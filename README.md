@@ -58,13 +58,17 @@ pip install -r requirements-dev.txt
 # 3. Environment
 cp .env.example .env
 
-# 4. Local infra (Postgres + Redis)
+# 4. Hydrate gitignored data files from the csv-reference snapshot
+#    (creates data/raw/mgnrega.csv etc. so the ML pipeline can run)
+python -m tools.hydrate_data
+
+# 5. Local infra (Postgres + Redis)
 docker compose -f infra/docker-compose.yml up -d
 
-# 5. Run EDA / sanity-check
+# 6. Run EDA / sanity-check
 python main.py
 
-# 6. Tests
+# 7. Tests
 pytest
 ```
 
@@ -76,7 +80,9 @@ See [docs/README.md](docs/README.md) for the full phased build plan.
 
 - **MGNREGA** — public expenditure and household-worked figures, per
   district per financial year. Source: [https://nrega.nic.in/](https://nrega.nic.in/).
-  Raw file lives at `data/raw/mgnrega.csv` (not committed by default).
+  Raw file lives at `data/raw/mgnrega.csv` (not committed by default — a
+  flat-named snapshot is kept in [`csv-reference/`](csv-reference/) and
+  `python -m tools.hydrate_data` restores it on a fresh clone).
 
 ## License
 

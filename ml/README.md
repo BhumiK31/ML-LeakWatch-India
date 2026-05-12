@@ -25,6 +25,11 @@ anomaly detector → score districts → explain every flag.
 source venv/bin/activate
 pip install -r requirements-dev.txt
 
+# 0. One-time: copy data/raw/mgnrega.csv etc. from csv-reference/ snapshot.
+#    data/raw/ is gitignored, so without this step train fails with
+#    FileNotFoundError: Raw scheme file not found.
+python -m tools.hydrate_data
+
 # 1. Train
 python -m ml.train --scheme MGNREGA
 # → ml/artifacts/leakwatch-mgnrega-v0.1.0.pkl
