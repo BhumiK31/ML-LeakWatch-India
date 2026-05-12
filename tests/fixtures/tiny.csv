@@ -1,0 +1,13 @@
+fin_year,state_name,district_name,Total_Exp,Total_Households_Worked
+2021,Maharashtra,Alpha,100.0,1000
+2022,Maharashtra,Alpha,110.0,1050
+2023,Maharashtra,Alpha,125.0,1100
+2024,Maharashtra,Alpha,500.0,1120
+2021, MAHARASHTRA , BETA ,200.0,2000
+2022,Maharashtra,Beta,210.0,2100
+2023,Maharashtra,Beta,220.0,2200
+2024,Maharashtra,Beta,230.0,2300
+2021,Maharashtra,Alpha,50.0,400
+2022,Maharashtra,Gamma,80.0,900
+2023,Maharashtra,Gamma,90.0,950
+2024,Maharashtra,Gamma,95.0,970

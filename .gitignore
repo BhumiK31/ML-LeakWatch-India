@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+
+# Data
+data/raw/
+data/processed/
+# Exclude contents of data/external/ but keep static lookup tables that the
+# app depends on (e.g. RTI authority directory). Note: must exclude contents
+# (``data/external/*``) rather than the directory itself, otherwise gitignore's
+# negation rule can't re-include files inside.
+data/external/*
+!data/external/rti_authorities.csv
+
+# ML artifacts
+ml/artifacts/
+
+# Backend dev artifacts
+backend/*.db
+backend/*.db-journal
+
+# Node / Next.js
+node_modules/
+.next/
+frontend/.next/
+frontend/node_modules/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Claude Code runtime state
+.claude/

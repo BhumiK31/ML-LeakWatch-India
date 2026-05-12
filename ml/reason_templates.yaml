@@ -1,0 +1,41 @@
+# Map a feature + direction to a human-readable phrase.
+# direction is "high" when the feature pushed the score up (more anomalous).
+fund_growth_yoy:
+  high: "Funds grew {value_pct:+.0f}% year-over-year, far above peers."
+  low: "Funds fell sharply year-over-year."
+household_growth_yoy:
+  high: "Households worked rose {value_pct:+.0f}% while funds moved differently."
+  low: "Households worked dropped {value_pct:+.0f}% — unusual contraction."
+fund_per_household:
+  high: "Per-household spend is {value:,.0f} — well above national norm."
+  low: "Per-household spend is unusually low at {value:,.0f}."
+district_fund_ratio:
+  high: "District received {value:.1f}x the yearly average fund allocation."
+  low: "District received far less than the yearly average."
+fund_zscore:
+  high: "Total funds are {value:+.1f}σ above the national mean."
+  low: "Total funds are {value:+.1f}σ below the national mean."
+fund_growth_ratio:
+  high: "Funds grew much faster than households worked — a classic leak signature."
+  low: "Funds shrank while households worked held steady."
+neighbor_deviation:
+  high: "District is {value:+.1f}σ above its state peers."
+  low: "District is {value:+.1f}σ below its state peers."
+rolling_3yr_fund_mean:
+  high: "3-year rolling fund average is elevated vs history."
+  low: "3-year rolling fund average is depressed vs history."
+rolling_3yr_fund_std:
+  high: "Fund volatility over 3 years is unusually high."
+  low: "Fund allocation is unusually flat over 3 years."
+sudden_jump:
+  high: "Sudden jump detected — |YoY change| exceeds 2σ of this district's own history."
+  low: ""
+election_year_flag:
+  high: "Flag fired in an election year."
+  low: ""
+fund_per_capita:
+  high: "Per-capita spend is elevated vs peer districts."
+  low: "Per-capita spend is depressed vs peer districts."
+rainfall_adjusted_demand:
+  high: "Rainfall-adjusted demand suggests expected households diverge from observed."
+  low: ""

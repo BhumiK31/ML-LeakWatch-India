@@ -1,0 +1,85 @@
+{
+  "nav": {
+    "home": "Home",
+    "explore": "Explore",
+    "leaderboard": "Leaderboard",
+    "compare": "Compare",
+    "upload": "Upload",
+    "methodology": "Methodology",
+    "about": "About",
+    "power_bi": "Power BI Dashboard"
+  },
+  "landing": {
+    "headline": "Find the money that never reached the people who needed it.",
+    "sub": "LeakWatch scores every district in India for leakage risk in welfare schemes — starting with MGNREGA.",
+    "cta_explore": "Explore the map",
+    "cta_method": "How it works",
+    "stat_districts": "Districts tracked",
+    "stat_schemes": "Schemes covered",
+    "stat_model": "Model version",
+    "featured": "Featured cases"
+  },
+  "filters": {
+    "scheme": "Scheme",
+    "year": "Year",
+    "state": "State",
+    "min_risk": "Min risk score",
+    "band": "Band",
+    "all": "All",
+    "reset": "Reset"
+  },
+  "bands": {
+    "Low": "Low",
+    "Moderate": "Moderate",
+    "High": "High",
+    "Critical": "Critical"
+  },
+  "district": {
+    "risk_score": "Risk score",
+    "reason": "Why this score",
+    "history": "History",
+    "top_factors": "Top factors",
+    "neighbors": "Neighbour districts",
+    "export": "Export"
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "sub": "Top flagged districts ranked by risk score",
+    "rank": "Rank",
+    "district": "District",
+    "state": "State",
+    "year": "Year",
+    "scheme": "Scheme",
+    "score": "Score",
+    "band": "Band",
+    "export_csv": "Export CSV"
+  },
+  "compare": {
+    "title": "Compare districts",
+    "sub": "Put two districts side by side",
+    "pick_a": "Pick first district",
+    "pick_b": "Pick second district"
+  },
+  "upload": {
+    "title": "Score your own data",
+    "sub": "Drop a CSV with one row per district-year to get risk scores back",
+    "drop": "Drop CSV here or click to browse",
+    "columns": "Expected columns",
+    "rows_scored": "Rows scored",
+    "download": "Download scored CSV"
+  },
+  "methodology": {
+    "title": "Methodology",
+    "sub": "How risk scores are computed"
+  },
+  "about": {
+    "title": "About LeakWatch",
+    "sub": "A civic-tech project against leakage"
+  },
+  "common": {
+    "loading": "Loading…",
+    "empty": "No results",
+    "error": "Something went wrong",
+    "retry": "Retry"
+  }
+}
